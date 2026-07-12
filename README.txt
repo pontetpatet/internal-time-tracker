@@ -1,0 +1,1 @@
+“For this phase, the system focuses on the core time-tracking functionality. User authentication can be added in future iterations to support multiple users and personalized analytics.”

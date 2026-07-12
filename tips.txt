@@ -1,0 +1,3 @@
+TIME-TRACKER NOTES:
+run backend - PS D:\time-tracker\backend> node index.js
+install
