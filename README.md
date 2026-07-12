@@ -2,7 +2,7 @@
 
 A full-stack time-tracking dashboard for logging work hours by task, project, and status — with weekly and monthly analytics to spot productivity patterns.
 
-Originally built during my Software Engineering internship at YouSource Inc., then redesigned with a cleaner "ledger and punch clock" aesthetic.
+Originally built during my Software Engineering internship, then redesigned with a cleaner "ledger and punch clock" aesthetic.
 
 ## Features
 
