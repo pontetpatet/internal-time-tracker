@@ -527,7 +527,7 @@ const closeEditModal = async () => {
 
 
       <footer className="text-center py-4 text-gray-500 text-sm mt-8">
-        © 2025 YouSource Internal Tracker — Built by Yul Eborde
+        © 2025 Internal Time Tracker — Built by Yul Eborde
       </footer>
     </div>
   );
